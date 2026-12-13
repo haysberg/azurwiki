@@ -28,6 +28,7 @@ L’OSINT est un acronyme pour Open Source Intelligence. Même si une littératu
 
 
 - [epieos](https://epieos.com/) *outils de recherche par adresse mail. Il référence les sites ou l'adresse mail est utilisé.*
+- [UserSearch](https://usersearch.com/) *Recherche par pseudonyme, adresse e-mail et téléphone, avec des données OSINT premium de plusieurs fournisseurs dans une même plateforme. Certaines recherches par pseudonyme sont accessibles sans compte ; un compte est nécessaire pour un accès complet et les données premium sont payantes.*
 - [intelx](https://intelx.io/) *moteur de recherche d'OSINT*
 - [haveibeenpwned](https://haveibeenpwned.com/) *site de recherche de fuite de données*
 - [webmii](https://webmii.com/) *Outil de recherche par nom et prénom.*
